@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Data and Checkpoints
+data/
+results/
+runs/
+*.ckpt
+*.npy
+*.pt
+
+# Logs and outputs
+*.log
+*.out
+*.err
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
